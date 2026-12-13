@@ -117,3 +117,10 @@ MIT.
 
 
 
+
+## Compatibility
+
+Requires DSH `0.2.2-rc.1` or later; verified on **0.3.0-rc.1**. The `sidebarRight`
+service surface used here (`openTabs` / `openTabIn` / `openResourceIn` / `actionsFor` /
+`isExpanded` / `create`) is identical between 0.2.2-rc.5 and 0.3.0-rc.1, and the tool
+row loads normally under the new tool registries.
